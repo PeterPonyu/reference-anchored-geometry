@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.pt
+*.log
+Rplots.pdf
+.pytest_cache/
+tmp/
+evidence/raag-v3/replay-*/

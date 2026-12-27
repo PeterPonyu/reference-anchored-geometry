@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: Please cite this software using the DOI below.
+type: software
+title: "Reference-anchored diagnostics of single-cell geometry and native allocation coherence"
+authors:
+  - family-names: Fu
+    given-names: Zeyu
+    orcid: https://orcid.org/0009-0001-8329-0108
+version: "2.0.2"
+doi: 10.5281/zenodo.22914408
+date-released: 2026-10-12
+repository-code: https://github.com/PeterPonyu/reference-anchored-geometry
+license:
+  - MIT
+  - CC-BY-4.0
+abstract: "Calibration, chance correction and sensitivity analysis of reference-anchored graph geometry and native probability-allocation diagnostics for single-cell representations: analysis code, synthetic calibration arrays, saved score tables, the matched representation and reference arrays of 24 stored objects, and the identity-explicit scorer with its decimal-oracle validation."
