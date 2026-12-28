@@ -6,9 +6,9 @@ authors:
   - family-names: Fu
     given-names: Zeyu
     orcid: https://orcid.org/0009-0001-8329-0108
-version: "2.0.2"
+version: "2.0.3"
 doi: 10.5281/zenodo.22914408
-date-released: 2026-10-12
+date-released: 2026-12-27
 repository-code: https://github.com/PeterPonyu/reference-anchored-geometry
 license:
   - MIT

@@ -4,7 +4,7 @@
 
 Analysis code and saved results of the study of the same title. It asks how graph construction, chance expectations, reference choice and allocation baselines change the interpretation of geometric preservation scores for single-cell representations.
 
-The archive, [doi:10.5281/zenodo.22914408](https://doi.org/10.5281/zenodo.22914408), also holds the large arrays. The objects analysed are fixed computational objects, not independent biological replicates.
+The archived copy is [doi:10.5281/zenodo.22914408](https://doi.org/10.5281/zenodo.22914408). The objects analysed are fixed computational objects, not independent biological replicates.
 
 ## Contents
 
